@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título SEO optimizado -->
+    <title>Béisbol para Stephanie - Entiende el Juego Fácil y Rápido</title>
+    <meta name="description" content="Una guía interactiva, visual y fácil para aprender las reglas y cómo se juega al béisbol. ¡Hecho para que cualquiera lo entienda!">
+    
+    <!-- Google Fonts: Outfit para un look moderno y premium -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <!-- Iconos de FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Menú de Navegación Lateral / Header -->
+    <header class="main-header glass-panel">
+        <div class="logo">
+            <i class="fa-solid fa-baseball fa-bounce" style="--fa-animation-duration: 3s;"></i>
+            <span>Béisbol para Stephanie</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">1. ¿De qué trata?</a></li>
+                <li><a href="#jugadores">2. Los Jugadores</a></li>
+                <li><a href="#reglas">3. Conceptos Clave</a></li>
+                <li><a href="#diamante">4. ¡Al Campo!</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+        
+        <!-- SECCIÓN 1: INTRODUCCIÓN -->
+        <section id="inicio" class="section-block">
+            <div class="hero-content text-panel glass-panel">
+                <h1>¡Hola Stephanie! 👋</h1>
+                <h2>Descubre el Béisbol de forma fácil y divertida</h2>
+                <p>Olvídate de las explicaciones aburridas. El béisbol es un juego de estrategia y rapidez. El objetivo principal es simple: <strong>dar la vuelta a las 3 bases y llegar a "Home" para anotar una carrera (un punto).</strong> ¡El equipo con más carreras al final, gana!</p>
+                <a href="#diamante" class="btn btn-primary pulse-anim">Ver el Campo Interactivo <i class="fa-solid fa-arrow-down"></i></a>
+            </div>
+            <div class="hero-illustration">
+                <div class="floating-baseball"><i class="fa-solid fa-baseball"></i></div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: POSICIONES BÁSICAS -->
+        <section id="jugadores" class="section-block">
+            <div class="section-header">
+                <h2>Los Protagonistas</h2>
+                <p>En el campo hay un equipo defendiendo (9 jugadores con guante) y uno atacando (bateando 1 por 1).</p>
+            </div>
+            
+            <div class="cards-grid">
+                <div class="glass-card">
+                    <div class="card-icon"><i class="fa-solid fa-hand-holding-hand"></i></div>
+                    <h3>Pitcher (Lanzador)</h3>
+                    <p>Es el que lanza la pelota desde el centro del campo. Su misión es hacer que el bateador falle.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="card-icon"><i class="fa-solid fa-mask"></i></div>
+                    <h3>Catcher (Receptor)</h3>
+                    <p>Se pone detrás del bateador (frecuentemente agachado). Atrapa los lanzamientos del pitcher si el bateador no le da.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="card-icon"><i class="fa-solid fa-gavel"></i></div>
+                    <h3>Bateador</h3>
+                    <p>El jugador del equipo contrario que intenta golpear la pelota con fuerza para correr por las bases.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: DICCIONARIO RÁPIDO (REGLAS Y CONCEPTOS) -->
+        <section id="reglas" class="section-block">
+            <div class="section-header text-center">
+                <h2>¿Qué significa eso que gritan?</h2>
+                <p>El idioma del béisbol en 4 simples términos</p>
+            </div>
+            
+            <div class="timeline-container">
+                <div class="timeline-item glass-panel hover-grow">
+                    <div class="term-badge strike-badge">STRIKE ❌</div>
+                    <div class="term-desc">
+                        <p><strong>Un lanzamiento bueno</strong> que el bateador falló (o no intentó batear). Si acumulas <strong>3 Strikes</strong>, quedas eliminado ("Ponchado").</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item glass-panel hover-grow">
+                    <div class="term-badge bola-badge">BOLA ⚪</div>
+                    <div class="term-desc">
+                        <p><strong>Un lanzamiento malo</strong> (muy alto, bajo o a los lados) que el bateador dejó pasar. Si el pitcher lanza <strong>4 Bolas</strong>, el bateador avanza "gratis" a 1ra base ("Walk").</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item glass-panel hover-grow">
+                    <div class="term-badge out-badge">OUT 🛑</div>
+                    <div class="term-desc">
+                        <p><strong>Jugador eliminado.</strong> Puede ser por 3 strikes, por atrapar su batazo en el aire, o si la bola llega a la base antes que él. Si un equipo hace <strong>3 Outs</strong>, se acaba su turno de batear.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item glass-panel hover-grow">
+                    <div class="term-badge hr-badge">HOME RUN 🚀</div>
+                    <div class="term-desc">
+                        <p><strong>El golpe perfecto.</strong> Sacar la pelota fuera de los límites del campo. El bateador y todos los que estén en las bases anotan puntos automáticamente.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: EL DIAMANTE INTERACTIVO -->
+        <section id="diamante" class="section-block interactive-section">
+            <div class="section-header text-center">
+                <h2>El Campo de Batalla (¡Toca el diamante!)</h2>
+                <p>Toca cada elemento del campo para descubrir su función o simula un lanzamiento.</p>
+            </div>
+
+            <div class="interactive-layout">
+                <!-- Campo Visual Mejorado -->
+                <div class="field-wrapper">
+                    <div class="field-container glass-panel-dark">
+                        <!-- Zonas de pasto y tierra -->
+                        <div class="grass-pattern"></div>
+                        <div class="dirt-background"></div>
+
+                        <!-- LAS BASES (Botones) -->
+                        <button class="base base-home" aria-label="Home Plate" onclick="explain('home')" title="Toca para info"></button>
+                        <button class="base base-first" aria-label="Primera Base" onclick="explain('primera')" title="Toca para info"></button>
+                        <button class="base base-second" aria-label="Segunda Base" onclick="explain('segunda')" title="Toca para info"></button>
+                        <button class="base base-third" aria-label="Tercera Base" onclick="explain('tercera')" title="Toca para info"></button>
+
+                        <!-- Jugadores / Posiciones -->
+                        <div class="player p-pitcher" title="Toca al Pitcher" onclick="explain('pitcher')"><i class="fa-solid fa-user-ninja"></i></div>
+                        <div class="player p-catcher" title="Toca al Catcher" onclick="explain('catcher')"><i class="fa-solid fa-user-shield"></i></div>
+
+                        <!-- Zona de Strike Visual -->
+                        <div id="strike-zone-overlay">
+                            <div class="zone-grid"></div>
+                        </div>
+                        
+                        <!-- Animación del pitcheo -->
+                        <div id="ball-animation"><i class="fa-solid fa-baseball"></i></div>
+                    </div>
+                </div>
+
+                <!-- Panel de Control y Explicaciones Dinámicas -->
+                <div class="control-panel glass-panel">
+                    <div class="status-monitor">
+                        <h3 id="title-text">🕹️ ¡Centro de Mando!</h3>
+                        <p id="desc-text">Toca las bases blancas en este cuadrángulo (que se llama diamante) o anima una jugada en el botón de abajo.</p>
+                    </div>
+
+                    <div class="actions-area">
+                        <button class="btn btn-action" onclick="simulatePitch()" id="action-btn">
+                            <i class="fa-solid fa-baseball-bat-ball"></i> ¡Simular un Lanzamiento!
+                        </button>
+                    </div>
+                    
+                    <div class="message-box glass-panel-dark" id="result-msg">
+                        <div class="msg-content">
+                            <span class="msg-desc">Esperando acción...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <footer class="main-footer glass-panel mt-5">
+            <p>Creado con <i class="fa-solid fa-heart beat-anim" style="color: #ff4757;"></i> para Stephanie. Porque el béisbol puede ser fácil de entender.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
